@@ -60,7 +60,7 @@ export type AIChatBoxProps = {
 };
 
 /**
- * A ready-to-use AI chat box component that integrates with the LLM system.
+ * Ready-to-use AI chat box component that integrates with the LLM system.
  *
  * Features:
  * - Matches server-side Message interface for seamless integration
@@ -176,7 +176,7 @@ export function AIChatBox({
     // Scroll immediately after sending
     scrollToBottom();
 
-    // Keep focus on input
+    // Focus on input
     textareaRef.current?.focus();
   };
 
